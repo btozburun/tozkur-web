@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>TOZKUR Zemin Mühendislik | Geoteknik Mühendisliği & Temel Çözümleri — İzmir</title>
+  <meta name="description" content="TOZKUR Zemin Mühendislik San. ve Tic. A.Ş. — Fore kazık, diyafram duvar, ankrajlı iksa, jet grout ve zemin iyileştirme. Bornova, İzmir.">
+  <meta name="theme-color" content="#0b0b0c">
+  <meta property="og:title" content="TOZKUR Zemin Mühendislik">
+  <meta property="og:description" content="Geoteknik Mühendisliği & Temel Çözümleri — Bornova, İzmir">
+  <meta property="og:image" content="assets/web/vinc-tozkur.jpg">
+  <link rel="icon" type="image/png" href="assets/web/logo-amblem-altin.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/web/fore-kazik-makinesi.jpg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ PRELOADER ============ -->
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader__inner">
+    <img src="assets/web/logo-amblem-acik.png" alt="" width="160" height="185">
+    <div class="preloader__bar"><span></span></div>
+    <p class="preloader__depth"><span id="preDepth">0.0</span> m</p>
+  </div>
+</div>
+
+<!-- ============ DEPTH GAUGE (desktop) ============ -->
+<aside class="gauge" aria-hidden="true">
+  <span class="gauge__label">DERİNLİK</span>
+  <div class="gauge__track"><span class="gauge__fill" id="gaugeFill"></span><span class="gauge__drill" id="gaugeDrill"></span></div>
+  <span class="gauge__value"><b id="gaugeVal">0.0</b> m</span>
+</aside>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+  <a href="#top" class="brand" aria-label="TOZKUR ana sayfa">
+    <img src="assets/web/logo-amblem-acik.png" alt="" width="44" height="51">
+    <span class="brand__txt"><b>TOZ<em>KUR</em></b><small>Zemin Mühendislik</small></span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Ana menü">
+    <a href="#hakkimizda">Kurumsal</a>
+    <a href="#hizmetler">Hizmetler</a>
+    <a href="#saha">Sahadan</a>
+    <a href="#surec">Süreç</a>
+    <a href="#ekip">Ekip</a>
+    <a href="#iletisim">İletişim</a>
+  </nav>
+  <a href="tel:+905344154201" class="header__cta"><span class="dot"></span>0534 415 42 01</a>
+  <button class="burger" id="burger" aria-label="Menüyü aç" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<!-- Mobile menu -->
+<div class="mmenu" id="mmenu">
+  <nav>
+    <a href="#hakkimizda"><i>01</i>Kurumsal</a>
+    <a href="#hizmetler"><i>02</i>Hizmetler</a>
+    <a href="#saha"><i>03</i>Sahadan</a>
+    <a href="#surec"><i>04</i>Süreç</a>
+    <a href="#ekip"><i>05</i>Ekip</a>
+    <a href="#iletisim"><i>06</i>İletişim</a>
+  </nav>
+  <div class="mmenu__foot">
+    <a href="tel:+905344154201">0534 415 42 01</a>
+    <a href="tel:+905542773833">0554 277 38 33</a>
+    <span>Kemalpaşa Mah. 6108/1 Sk. No:18/A Bornova-İzmir</span>
+  </div>
+</div>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero__bg-grid" aria-hidden="true"></div>
+    <div class="hero__content">
+      <p class="eyebrow" data-reveal><span class="line"></span>Geoteknik Mühendisliği &amp; Temel Çözümleri</p>
+      <h1 class="hero__title">
+        <span class="split"><span>Sağlam yapılar,</span></span>
+        <span class="split"><span><em class="gold-text">sağlam zeminle</em></span></span>
+        <span class="split"><span>başlar.</span></span>
+      </h1>
+      <p class="hero__lead" data-reveal style="--d:.5s">Fore kazıktan diyafram duvara, ankrajlı iksadan jet grouta — İzmir'den tüm Türkiye'ye, yapınızın görünmeyen ama en kritik kısmını mühendislik disipliniyle inşa ediyoruz.</p>
+      <div class="hero__actions" data-reveal style="--d:.65s">
+        <a href="#iletisim" class="btn btn--gold"><span>Teklif Alın</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="#hizmetler" class="btn btn--ghost"><span>Hizmetlerimiz</span></a>
+      </div>
+    </div>
+
+    <div class="hero__pillars" aria-hidden="true">
+      <div class="pillar pillar--a" data-speed="-0.08">
+        <video muted loop playsinline preload="none" poster="assets/web/santiye-vinc.jpg" data-src="assets/web/santiye-vinc.mp4"></video>
+      </div>
+      <div class="pillar pillar--b" data-speed="0.06">
+        <video muted loop playsinline preload="none" poster="assets/web/fore-kazik-makinesi.jpg" data-src="assets/web/fore-kazik-makinesi.mp4" data-priority></video>
+      </div>
+      <div class="pillar pillar--c" data-speed="-0.14">
+        <video muted loop playsinline preload="none" poster="assets/web/diyafram-kepce.jpg" data-src="assets/web/diyafram-kepce.mp4"></video>
+      </div>
+    </div>
+
+    <a href="#hakkimizda" class="scroll-cue" aria-label="Aşağı kaydır"><span>Kaydır</span><i></i></a>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Fore Kazık</span><b>✦</b><span>Diyafram Duvar</span><b>✦</b><span>Ankrajlı İksa</span><b>✦</b><span>Jet Grout</span><b>✦</b><span>Zemin İyileştirme</span><b>✦</b><span>Geoteknik Proje</span><b>✦</b>
+      <span>Fore Kazık</span><b>✦</b><span>Diyafram Duvar</span><b>✦</b><span>Ankrajlı İksa</span><b>✦</b><span>Jet Grout</span><b>✦</b><span>Zemin İyileştirme</span><b>✦</b><span>Geoteknik Proje</span><b>✦</b>
+    </div>
+  </div>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about section" id="hakkimizda">
+    <div class="container about__grid">
+      <div class="about__media" data-reveal>
+        <div class="about__img about__img--main">
+          <img src="assets/web/vinc-tozkur-sm.jpg" srcset="assets/web/vinc-tozkur-sm.jpg 700w, assets/web/vinc-tozkur.jpg 1600w" sizes="(max-width: 900px) 90vw, 40vw" alt="TOZKUR logolu paletli vinç şantiyede" loading="lazy" width="700" height="933">
+        </div>
+        <div class="about__img about__img--float" data-parallax="0.12">
+          <img src="assets/web/fore-kazik-ekipman-sm.jpg" alt="Fore kazık delgi makinesi" loading="lazy" width="700" height="1232">
+        </div>
+        <div class="about__badge">
+          <svg viewBox="0 0 200 200" class="spin"><defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><text><textPath href="#circ" textLength="486" lengthAdjust="spacing">TOZKUR • ZEMİN MÜHENDİSLİK • </textPath></text></svg>
+          <img src="assets/web/logo-amblem-acik.png" alt="" width="60" height="69">
+        </div>
+      </div>
+      <div class="about__text">
+        <p class="eyebrow" data-reveal><span class="line"></span>Kurumsal</p>
+        <h2 class="h2" data-reveal>Görünmeyen kısmı <em class="gold-text">kusursuz</em> olan yapılar, nesiller boyu ayakta kalır.</h2>
+        <p data-reveal>TOZKUR Zemin Mühendislik Sanayi ve Ticaret A.Ş.; zemin etüdünden geoteknik tasarıma, derin temel ve iksa uygulamalarından saha izlemesine kadar tüm süreci tek elden yöneten bir geoteknik mühendislik firmasıdır.</p>
+        <p data-reveal>Yüksek inşaat mühendisi kadromuz, modern makine parkımız ve sahadaki tecrübemizle; her projede zeminin dilini doğru okur, yapının güvenliğini en derinden başlatırız.</p>
+        <ul class="about__list" data-reveal>
+          <li><span class="about__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 6l-6 15M12 6l6 15M8.5 15h7"/><circle cx="12" cy="6" r="1.6"/></svg></span>Projeye özel geoteknik çözüm</li>
+          <li><span class="about__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V4h3l11 6M7 4l-3 4M14 8v7M12.5 15h3v2.5h-3zM2 21h20M9 21v-3h6v3"/></svg></span>Kendi makine parkımızla uygulama</li>
+          <li><span class="about__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v5.5c0 5-3.4 8.6-8 9.5-4.6-.9-8-4.5-8-9.5V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span>İş güvenliği odaklı saha yönetimi</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="services section" id="hizmetler">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow" data-reveal><span class="line"></span>Hizmetlerimiz</p>
+        <h2 class="h2" data-reveal>Zeminin her katmanı için <em class="gold-text">mühendislik</em>.</h2>
+      </div>
+
+      <ul class="svc" id="svcList">
+        <li class="svc__item" data-reveal>
+          <span class="svc__no">01</span>
+          <h3>Fore Kazık</h3>
+          <p>Yüksek yük taşıma kapasitesi gereken yapılarda, zemine delgi ile açılıp donatı ve betonla oluşturulan derin temel elemanları.</p>
+          <span class="svc__arrow"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+        </li>
+        <li class="svc__item" data-reveal>
+          <span class="svc__no">02</span>
+          <h3>Diyafram Duvar</h3>
+          <p>Derin kazılarda su geçirimsiz, kalıcı ve yüksek rijitlikte perde duvar; hidrolik kepçe ile panel panel imalat.</p>
+          <span class="svc__arrow"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+        </li>
+        <li class="svc__item" data-reveal>
+          <span class="svc__no">03</span>
+          <h3>Ankrajlı İksa Sistemleri</h3>
+          <p>Komşu yapıları ve yolları koruyarak güvenli derin kazı; öngermeli ankraj, başlık kirişi ve çelik strut çözümleri.</p>
+          <span class="svc__arrow"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+        </li>
+        <li class="svc__item" data-reveal>
+          <span class="svc__no">04</span>
+          <h3>Jet Grout</h3>
+          <p>Yüksek basınçlı enjeksiyonla zemin-çimento kolonları; sıvılaşma riskine karşı iyileştirme ve su kesici perdeler.</p>
+          <span class="svc__arrow"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+        </li>
+        <li class="svc__item" data-reveal>
+          <span class="svc__no">05</span>
+          <h3>Zemin İyileştirme</h3>
+          <p>Taşıma gücü düşük zeminlerde oturma ve sıvılaşma problemlerine karşı projeye özel iyileştirme yöntemleri.</p>
+          <span class="svc__arrow"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+        </li>
+        <li class="svc__item" data-reveal>
+          <span class="svc__no">06</span>
+          <h3>Geoteknik Proje &amp; Danışmanlık</h3>
+          <p>Zemin etüdü değerlendirmesi, temel sistemi seçimi, iksa projelendirme ve uygulama sürecinde aletsel izleme.</p>
+          <span class="svc__arrow"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ FIELD / HORIZONTAL GALLERY ============ -->
+  <section class="field" id="saha">
+    <div class="field__sticky">
+      <div class="field__head container">
+        <div>
+          <p class="eyebrow" data-reveal><span class="line"></span>Sahadan</p>
+          <h2 class="h2" data-reveal>Sağlam zeminler, <em class="gold-text">güvenli</em> gelecekler.</h2>
+        </div>
+        <p class="field__hint" data-reveal>Şantiyelerimizden gerçek görüntüler <span class="field__progress"><i id="fieldBar"></i></span></p>
+      </div>
+      <div class="field__rail" id="fieldRail">
+        <figure class="reel">
+          <video muted loop playsinline preload="none" poster="assets/web/proje-alani.jpg" data-src="assets/web/proje-alani.mp4"></video>
+          <figcaption><span>01</span>Kentsel proje alanı</figcaption>
+        </figure>
+        <figure class="reel">
+          <video muted loop playsinline preload="none" poster="assets/web/kazik-delgi.jpg" data-src="assets/web/kazik-delgi.mp4"></video>
+          <figcaption><span>02</span>Fore kazık delgisi</figcaption>
+        </figure>
+        <figure class="reel">
+          <video muted loop playsinline preload="none" poster="assets/web/tozkur-vinc.jpg" data-src="assets/web/tozkur-vinc.mp4"></video>
+          <figcaption><span>03</span>TOZKUR paletli vinç</figcaption>
+        </figure>
+        <figure class="reel">
+          <video muted loop playsinline preload="none" poster="assets/web/diyafram-gun-batimi.jpg" data-src="assets/web/diyafram-gun-batimi.mp4"></video>
+          <figcaption><span>04</span>Diyafram duvar imalatı</figcaption>
+        </figure>
+        <figure class="reel reel--photo">
+          <img src="assets/web/vinc-tozkur-sm.jpg" alt="TOZKUR vinç" loading="lazy">
+          <figcaption><span>05</span>Saha hazırlığı</figcaption>
+        </figure>
+        <figure class="reel">
+          <video muted loop playsinline preload="none" poster="assets/web/diyafram-kepce.jpg" data-src="assets/web/diyafram-kepce.mp4"></video>
+          <figcaption><span>06</span>Hidrolik kepçe ile kazı</figcaption>
+        </figure>
+        <figure class="reel reel--photo">
+          <img src="assets/web/saha-makine-parki-sm.jpg" alt="TOZKUR vinç ve fore kazık makinesi" loading="lazy">
+          <figcaption><span>07</span>Makine parkımız</figcaption>
+        </figure>
+        <div class="reel reel--end">
+          <p>Projeniz için sahaya<br><em class="gold-text">hazırız.</em></p>
+          <a href="#iletisim" class="btn btn--gold"><span>Keşif Talep Et</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROCESS ============ -->
+  <section class="process section" id="surec">
+    <div class="container">
+      <div class="section-head section-head--center">
+        <p class="eyebrow" data-reveal><span class="line"></span>Çalışma Sürecimiz<span class="line"></span></p>
+        <h2 class="h2" data-reveal>Yüzeyden <em class="gold-text">derine</em>, adım adım.</h2>
+      </div>
+      <div class="steps" id="steps">
+        <div class="steps__line"><span id="stepsFill"></span></div>
+        <article class="step" data-reveal>
+          <span class="step__depth">−0 m</span>
+          <div class="step__card"><b>01</b><h3>Zemin Etüdü &amp; Keşif</h3><p>Sondaj verileri, laboratuvar sonuçları ve saha keşfiyle zeminin karakterini ortaya koyarız.</p></div>
+        </article>
+        <article class="step" data-reveal>
+          <span class="step__depth">−10 m</span>
+          <div class="step__card"><b>02</b><h3>Geoteknik Tasarım</h3><p>Yapıya ve zemine en uygun, ekonomik ve güvenli temel / iksa sistemini projelendiririz.</p></div>
+        </article>
+        <article class="step" data-reveal>
+          <span class="step__depth">−20 m</span>
+          <div class="step__card"><b>03</b><h3>Uygulama</h3><p>Kendi ekip ve makinelerimizle, iş güvenliği kurallarına tam uyumlu saha imalatı.</p></div>
+        </article>
+        <article class="step" data-reveal>
+          <span class="step__depth">−30 m</span>
+          <div class="step__card"><b>04</b><h3>İzleme &amp; Teslim</h3><p>Aletsel ölçümlerle performansı doğrular, raporlayarak projeyi güvenle teslim ederiz.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CINEMATIC BAND ============ -->
+  <section class="band" id="band">
+    <video muted loop playsinline preload="none" poster="assets/web/diyafram-gun-batimi.jpg" data-src="assets/web/diyafram-gun-batimi.mp4"></video>
+    <div class="band__overlay"></div>
+    <div class="band__content container">
+      <img src="assets/web/logo-amblem-altin.png" alt="" width="70" height="76" data-reveal>
+      <blockquote data-reveal>“Her yapı, zeminine verdiği <em class="gold-text">söz</em> kadar sağlamdır.”</blockquote>
+      <p data-reveal>TOZKUR Zemin Mühendislik</p>
+    </div>
+  </section>
+
+  <!-- ============ TEAM ============ -->
+  <section class="team section" id="ekip">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow" data-reveal><span class="line"></span>Yönetim</p>
+        <h2 class="h2" data-reveal>Projeniz, <em class="gold-text">doğrudan</em> bizimle.</h2>
+      </div>
+      <div class="cards">
+        <article class="bcard" data-tilt data-reveal>
+          <div class="bcard__inner">
+            <div class="bcard__top">
+              <img src="assets/web/logo-amblem-altin.png" alt="" width="64" height="70" loading="lazy">
+              <div><b>TOZKUR</b><span>Zemin Mühendislik</span></div>
+            </div>
+            <p class="bcard__slogan">Geoteknik Mühendisliği &amp; Temel Çözümleri</p>
+            <h3>Batuhan Tozburun</h3>
+            <p class="bcard__role">Yönetici Ortak · Yüksek İnşaat Mühendisi</p>
+            <div class="bcard__links">
+              <a href="tel:+905344154201"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>0534 415 42 01</a>
+              <a href="mailto:b.tozburun@tozkurzemin.com"><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 6l9 7 9-7"/></svg>b.tozburun@tozkurzemin.com</a>
+            </div>
+            <span class="bcard__shine"></span>
+          </div>
+        </article>
+        <article class="bcard" data-tilt data-reveal style="--d:.15s">
+          <div class="bcard__inner">
+            <div class="bcard__top">
+              <img src="assets/web/logo-amblem-altin.png" alt="" width="64" height="70" loading="lazy">
+              <div><b>TOZKUR</b><span>Zemin Mühendislik</span></div>
+            </div>
+            <p class="bcard__slogan">Geoteknik Mühendisliği &amp; Temel Çözümleri</p>
+            <h3>Adem Kurum</h3>
+            <p class="bcard__role">Yönetici Ortak · Teknik Müdür</p>
+            <div class="bcard__links">
+              <a href="tel:+905542773833"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>0554 277 38 33</a>
+              <a href="mailto:a.kurum@tozkurzemin.com"><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 6l9 7 9-7"/></svg>a.kurum@tozkurzemin.com</a>
+            </div>
+            <span class="bcard__shine"></span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact section" id="iletisim">
+    <div class="container contact__grid">
+      <div class="contact__info">
+        <p class="eyebrow" data-reveal><span class="line"></span>İletişim</p>
+        <h2 class="h2" data-reveal>Temeli birlikte <em class="gold-text">atalım</em>.</h2>
+        <p data-reveal>Projenizin zemin koşullarını paylaşın; size en uygun geoteknik çözümü ve teklifi hızlıca hazırlayalım.</p>
+        <ul class="contact__list" data-reveal>
+          <li><small>Adres</small><a href="https://www.google.com/maps/search/?api=1&query=Kemalpa%C5%9Fa+Mah.+6108%2F1+Sk.+No%3A18%2FA+Bornova+%C4%B0zmir" target="_blank" rel="noopener">Kemalpaşa Mah. 6108/1 Sk. No:18/A<br>Bornova / İzmir</a></li>
+          <li><small>Telefon</small><a href="tel:+905344154201">0534 415 42 01</a><a href="tel:+905542773833">0554 277 38 33</a></li>
+          <li><small>Web</small><a href="https://www.tozkurzemin.com">www.tozkurzemin.com</a></li>
+        </ul>
+      </div>
+      <form class="form" id="contactForm" data-reveal>
+        <h3>Hızlı Teklif Formu</h3>
+        <div class="form__row">
+          <label><input name="ad" required placeholder=" "><span>Ad Soyad</span></label>
+          <label><input name="tel" type="tel" required placeholder=" "><span>Telefon</span></label>
+        </div>
+        <label class="form__select"><select name="hizmet">
+          <option>Fore Kazık</option><option>Diyafram Duvar</option><option>Ankrajlı İksa</option><option>Jet Grout</option><option>Zemin İyileştirme</option><option>Geoteknik Proje / Danışmanlık</option><option>Diğer</option>
+        </select><span>İlgilendiğiniz Hizmet</span></label>
+        <label><textarea name="mesaj" rows="4" placeholder=" "></textarea><span>Proje Bilgisi (konum, kat sayısı, kazı derinliği…)</span></label>
+        <button class="btn btn--gold btn--full" type="submit"><span>WhatsApp ile Gönder</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <p class="form__note">Formu gönderdiğinizde mesajınız WhatsApp üzerinden doğrudan ekibimize iletilir.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer__top">
+    <img src="assets/web/logo-tam-acik.png" alt="TOZKUR Zemin Mühendislik" width="240" height="175" loading="lazy">
+    <p class="footer__big">Zeminin derinliğinden,<br><em class="gold-text">geleceğin temeline.</em></p>
+  </div>
+  <div class="container footer__bottom">
+    <span>© <span id="year">2026</span> TOZKUR Zemin Mühendislik San. ve Tic. A.Ş.</span>
+    <nav><a href="#hizmetler">Hizmetler</a><a href="#saha">Sahadan</a><a href="#iletisim">İletişim</a></nav>
+    <a href="#top" class="totop">Yukarı ↑</a>
+  </div>
+</footer>
+
+<a href="https://wa.me/905344154201" class="wa" target="_blank" rel="noopener" aria-label="WhatsApp ile yazın">
+  <svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.4 14.7 14.7 0 0 0 5.6 5c2.1.9 2.9 1 4 .8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c-.1-.2-.3-.3-.6-.5z"/></svg>
+</a>
+
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "tozkur", "runtimeExecutable": "/bin/sh", "runtimeArgs": ["-c", "cd /private/tmp/claude-501/-Users-nerovary-Downloads-tozkur/18ef31ec-a56a-415f-9b42-9f98850119bf/scratchpad/site && exec python3 -m http.server 5173"], "port": 5173 }
+  ]
+}
